@@ -1,4 +1,4 @@
-Welcome to the ethereum-raffle white-paper.
+# Welcome to the ethereum-raffle white-paper.
 
 Features:
 - Miners, contract owners and players alone cannot influence the outcome.
